@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BijiKopiSahaja | Green Bean Kopi Pagar Alam</title>
+<meta name="claude:search" content="Website company profile BijiKopiSahaja, pemasok biji kopi mentah (green bean) Arabika dan Robusta Pagar Alam untuk roastery dan kedai kopi Jabodetabek. Berisi katalog, daftar harga grosir, kalkulator simulasi harga, dan pemesanan lewat WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--espresso:#2C1810;--forest:#2D4A3E;--gold:#C88A3B;--bg:#F7F3EE;--card:#fffdfa;--ink:#2C1810;--muted:#6b574c;--line:#e2d7ca;--title:#2D4A3E;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1b110c;--card:#261a13;--ink:#f3ebe2;--muted:#bfae9f;--line:#47352a;--title:#e8c28e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b110c;--card:#261a13;--ink:#f3ebe2;--muted:#bfae9f;--line:#47352a;--title:#e8c28e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{font:16px/1.65 "Public Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:#2C1810;z-index:10}
+h1,h2,h3,.brand{font-family:Fraunces,Georgia,serif;line-height:1.2;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem);color:var(--title);margin-bottom:12px}
+h3{font-size:1.2rem;margin-bottom:6px}
+.w{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding:64px 0}
+p.lead{color:var(--muted);max-width:62ch;margin-bottom:28px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:#2C1810;color:#F7F3EE}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:12px}
+.brand{font-size:1.25rem}
+nav{display:flex;gap:20px;align-items:center;font-size:.92rem}
+nav a,.brand,footer a{color:inherit;text-decoration:none}
+.btn{display:inline-block;padding:12px 20px;border-radius:6px;background:var(--gold);color:#2C1810!important;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.ghost{background:transparent;color:#F7F3EE!important;border:1px solid #C88A3B}
+#menu{display:none;background:none;border:1px solid #C88A3B;color:#F7F3EE;border-radius:6px;padding:8px 14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{background:#2D4A3E;color:#F7F3EE;padding:72px 0 120px;position:relative}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px;height:90px;background:var(--bg);clip-path:polygon(0 100%,0 75%,18% 55%,30% 68%,52% 5%,57% 18%,61% 8%,82% 70%,100% 45%,100% 100%)}
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);margin-bottom:18px}
+.hero p{max-width:58ch;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.sack{background:#F7F3EE;color:#2C1810;border:2px dashed #C88A3B;padding:26px;border-radius:4px 4px 28px 28px;transform:rotate(2deg)}
+.sack b{font:600 1.7rem Fraunces,Georgia,serif;display:block}
+.sack div{border-top:1px solid #d8c9b6;padding:10px 0 0;margin-top:10px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.ico{font-size:1.8rem;display:block;margin-bottom:8px}
+.prod{border-top:6px solid var(--forest)}.prod.r{border-top-color:var(--gold)}
+.prod dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin-top:12px}
+.prod dt{color:var(--muted)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);min-width:440px}
+th,td{padding:14px 16px;border:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{background:#2C1810;color:#F7F3EE}
+.promo{margin-top:22px;background:#C88A3B;color:#2C1810;border-radius:10px;padding:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tabs button{padding:10px 16px;border-radius:30px;border:1px solid var(--line);background:none;color:inherit;font:600 .92rem "Public Sans",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#2D4A3E;color:#F7F3EE;border-color:#2D4A3E}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{margin-bottom:24px}
+.field label{display:flex;justify-content:space-between;align-items:center;font-weight:600;gap:10px}
+input[type=number]{width:100px;padding:8px;font:inherit;text-align:right;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+input[type=range]{width:100%;accent-color:#C88A3B;margin-top:10px}
+.out{background:#2C1810;color:#F7F3EE;border-radius:10px;padding:26px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #56392b}
+.row span:last-child{text-align:right}
+.total{font:600 2.1rem Fraunces,Georgia,serif;color:#e8b570;margin:14px 0}
+#badge{background:#2D4A3E;border-radius:6px;padding:10px 14px;margin-bottom:14px}
+#warn{color:#ffc9a8;margin-bottom:14px}
+[hidden]{display:none!important}
+.btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+ol{list-style:none;padding:0;counter-reset:s}
+ol li{counter-increment:s;border-top:3px solid var(--gold);padding-top:14px}
+ol li::before{content:counter(s);font:600 2rem Fraunces,Georgia,serif;color:var(--title);display:block}
+footer{background:#2C1810;color:#F7F3EE;padding:48px 0 28px}
+@media(max-width:820px){
+.split,.calc{grid-template-columns:1fr}
+#menu{display:block}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:#2C1810;flex-direction:column;align-items:stretch;padding:16px 20px 22px}
+nav.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w bar">
+<a class="brand" href="#beranda">BijiKopiSahaja</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav">
+<a href="#beranda">Beranda</a><a href="#produk">Produk</a><a href="#harga">Harga Grosir</a><a href="#simulasi">Simulasi Harga</a><a href="#tentang">Tentang Kami</a>
+<a class="btn" href="https://wa.me/6289504378637" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+</nav></div></header>
+
+<main>
+<div class="hero" id="beranda"><div class="w split">
+<div>
+<h1>Biji Kopi Sumatera Selatan Asli Pagar Alam untuk Roastery.</h1>
+<p>BijiKopiSahaja memasok green bean first-hand dari petani, dengan kadar air terjaga 12–13% dan pengiriman kargo ke Jabodetabek.</p>
+<div class="cta"><a class="btn" href="#simulasi">Hitung Simulasi Harga</a><a class="btn ghost" href="https://wa.me/6289504378637" target="_blank" rel="noopener">Tanya Stok &amp; Sampel</a></div>
+</div>
+<aside class="sack"><b>Green bean Pagar Alam</b><div>Arabika, ±1.450 mdpl</div><div>Robusta, 850–1.000 mdpl</div><div>Kadar air 12–13%</div><div>Grosir mulai 10 kg</div></aside>
+</div></div>
+
+<section id="tentang"><div class="w">
+<h2>Tentang Kami</h2>
+<p class="lead">BijiKopiSahaja mendistribusikan biji kopi mentah asal Pagar Alam, Sumatera Selatan, untuk roastery, kedai kopi, dan distributor di Jabodetabek.</p>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true">🌱</span><h3>Langsung dari petani</h3><p>Pasokan dari petani Pagar Alam tanpa perantara panjang.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">💧</span><h3>Sortasi dan kadar air terjaga</h3><p>Kadar air 12–13%, siap sangrai.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">⚖️</span><h3>Volume fleksibel</h3><p>Melayani 10 kg hingga partai kuintalan, termasuk paket mix.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">🚚</span><h3>Kargo hemat</h3><p>Konsolidasi pengiriman ke Jabodetabek.</p></div>
+</div></div></section>
+
+<section id="produk"><div class="w">
+<h2>Produk Utama</h2>
+<div class="grid">
+<article class="card prod"><h3>Arabika Pagar Alam (Green Bean)</h3><dl><dt>Elevasi</dt><dd>±1.450 mdpl</dd><dt>Rasa</dt><dd>Buah tropis, gula aren</dd><dt>Cocok untuk</dt><dd>Filter/V60 dan espresso base</dd></dl></article>
+<article class="card prod r"><h3>Robusta Pagar Alam (Green Bean)</h3><dl><dt>Elevasi</dt><dd>850–1.000 mdpl</dd><dt>Rasa</dt><dd>Body tebal, cokelat hitam, nutty</dd><dt>Cocok untuk</dt><dd>Es kopi susu dan tubruk</dd></dl></article>
+</div></div></section>
+
+<section id="harga"><div class="w">
+<h2>Harga Grosir per Kg</h2>
+<div class="scroll"><table>
+<thead><tr><th>Volume</th><th>Arabika</th><th>Robusta</th></tr></thead>
+<tbody>
+<tr><td>100 kg ke atas (1 kuintal)</td><td>Rp 130.000</td><td>Rp 95.000</td></tr>
+<tr><td>50–99 kg</td><td>Rp 135.000</td><td>Rp 100.000</td></tr>
+<tr><td>20–49 kg</td><td>Rp 140.000</td><td>Rp 105.000</td></tr>
+<tr><td>10–19 kg</td><td>Rp 150.000</td><td>Rp 115.000</td></tr>
+</tbody></table></div>
+<div class="promo"><h3>Paket Mix 1 Kuintal (50 kg Arabika + 50 kg Robusta)</h3><p>Otomatis dapat harga terbaik: Arabika Rp 130.000/kg dan Robusta Rp 95.000/kg. Total <strong>Rp 11.250.000</strong>, hemat Rp 500.000 dibanding beli terpisah di tier 50 kg.</p></div>
+</div></section>
+
+<section id="simulasi"><div class="w">
+<h2>Simulasi Harga</h2>
+<p class="lead">Minimal 10 kg per varietas. Jika total mencapai 100 kg, kedua varietas mendapat harga kuintal.</p>
+<div class="tabs" role="group" aria-label="Mode pembelian">
+<button data-m="a" aria-pressed="false">Arabika Saja</button><button data-m="r" aria-pressed="false">Robusta Saja</button><button data-m="m" aria-pressed="true">Paket Mix (Arabika + Robusta)</button>
+</div>
+<div class="calc">
+<div class="card">
+<div class="field" id="fa"><label for="na">Arabika (kg)<input type="number" id="na" min="0" max="500" value="50" inputmode="numeric"></label><input type="range" id="sa" min="0" max="500" value="50" aria-label="Geser jumlah Arabika"></div>
+<div class="field" id="fr"><label for="nr">Robusta (kg)<input type="number" id="nr" min="0" max="500" value="50" inputmode="numeric"></label><input type="range" id="sr" min="0" max="500" value="50" aria-label="Geser jumlah Robusta"></div>
+<p>Maksimal 500 kg per varietas. Untuk volume lebih besar, hubungi kami.</p>
+</div>
+<div class="out" aria-live="polite">
+<div class="row"><span>Total berat</span><span id="w"></span></div>
+<div class="row"><span>Tier harga</span><span id="t"></span></div>
+<div class="row"><span>Arabika</span><span id="da"></span></div>
+<div class="row"><span>Robusta</span><span id="dr"></span></div>
+<div class="total" id="tot"></div>
+<div id="badge"></div>
+<p id="warn"></p>
+<a class="btn" id="wa" target="_blank" rel="noopener">Pesan Estimasi Ini via WhatsApp</a>
+<p><small>Estimasi belum termasuk ongkos kirim. Stok dan harga akhir dikonfirmasi via WhatsApp.</small></p>
+</div></div></div></section>
+
+<section><div class="w">
+<h2>Alur Pemesanan dan Pengiriman</h2>
+<ol class="grid">
+<li><h3>Pilih kopi</h3><p>Tentukan varietas dan jumlah di kalkulator.</p></li>
+<li><h3>Konfirmasi</h3><p>Cek stok dan jadwal sangrai/panen via WhatsApp 089504378637.</p></li>
+<li><h3>Bayar dan kemas</h3><p>Karung terpisah per varietas dengan label kadar air.</p></li>
+<li><h3>Kirim</h3><p>Kargo ke alamat Anda di Jabodetabek.</p></li>
+</ol></div></section>
+</main>
+
+<footer><div class="w grid">
+<div><h3>BijiKopiSahaja</h3><p>Green bean kopi Pagar Alam.</p></div>
+<div><h3>Alamat pengiriman</h3><p>Pagar Alam, Sumatera Selatan (melayani Jabodetabek)</p></div>
+<div><h3>Kontak</h3><p>WhatsApp: <a href="https://wa.me/6289504378637" target="_blank" rel="noopener">089504378637</a><br>Email: bijikopisahaja@email.com<br>Instagram: @bijikopisahaja</p></div>
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const rp=n=>'Rp '+n.toLocaleString('id-ID');
+const TIERS=[{min:100,a:130000,r:95000,l:'100 kg ke atas'},{min:50,a:135000,r:100000,l:'50–99 kg'},{min:20,a:140000,r:105000,l:'20–49 kg'},{min:10,a:150000,r:115000,l:'10–19 kg'}];
+let mode='m';
+const clamp=v=>Math.min(500,Math.max(0,Math.floor(Number(v)||0)));
+function calc(){
+  const a=mode==='r'?0:clamp($('na').value), r=mode==='a'?0:clamp($('nr').value);
+  const total=a+r, bulk=total>=100;
+  const tier=kg=>bulk?TIERS[0]:TIERS.find(t=>kg>=t.min);
+  const ta=a?tier(a):null, tr=r?tier(r):null;
+  const ok=total>0&&!(a&&!ta)&&!(r&&!tr);
+  const sa=ta?a*ta.a:0, sr=tr?r*tr.r:0;
+  const label=!ok?'-':bulk?'Harga kuintal (100 kg ke atas)':[ta&&'Arabika '+ta.l,tr&&'Robusta '+tr.l].filter(Boolean).join(', ');
+  const line=(kg,t,k,sub)=>!kg?'0 kg':t?kg+' kg × '+rp(t[k])+' = '+rp(sub):kg+' kg (di bawah minimum)';
+  $('w').textContent=total+' kg';
+  $('t').textContent=label;
+  $('da').textContent=line(a,ta,'a',sa);
+  $('dr').textContent=line(r,tr,'r',sr);
+  $('tot').textContent=ok?rp(sa+sr):'-';
+  $('warn').textContent=ok?'':'Minimal pemesanan grosir 10 kg'+(total>=10?' per varietas. Tambah jumlahnya atau isi 0.':'.');
+  $('warn').hidden=ok;
+  const save=a*(TIERS[1].a-TIERS[0].a)+r*(TIERS[1].r-TIERS[0].r);
+  $('badge').hidden=!bulk;
+  $('badge').textContent='Anda hemat '+rp(save)+' dibanding harga tier 50–99 kg';
+  const wa=$('wa');
+  wa.setAttribute('aria-disabled',!ok);
+  if(ok){
+    const msg=`Halo BijiKopiSahaja, saya ingin memesan green bean:\n- Arabika: ${a} kg (${rp(sa)})\n- Robusta: ${r} kg (${rp(sr)})\nTotal berat: ${total} kg\nTier harga: ${label}\nEstimasi total: ${rp(sa+sr)}\nMohon konfirmasi stok dan jadwal kirim.`;
+    wa.href='https://wa.me/6289504378637?text='+encodeURIComponent(msg);
+  } else wa.removeAttribute('href');
+}
+['a','r'].forEach(k=>{
+  const n=$('n'+k),s=$('s'+k);
+  n.oninput=()=>{if(n.value!=='')n.value=clamp(n.value);s.value=clamp(n.value);calc()};
+  s.oninput=()=>{n.value=s.value;calc()};
+});
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
+  mode=b.dataset.m;
+  document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $('fa').hidden=mode==='r';$('fr').hidden=mode==='a';
+  calc();
+});
+const nav=$('nav'),menu=$('menu');
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+nav.onclick=e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded',false)}};
+calc();
+</script>
+</body>
+</html>
